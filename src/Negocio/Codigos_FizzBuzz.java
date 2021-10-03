@@ -192,11 +192,11 @@ contadorCadena= (b-a)+1;
 //CREANDO LA MATRIZ DE n FILAS SIN DEFINIR COLUMNAS      
         char [][] matriz = new char[contadorCadena][];          
          
+        
+        
          //IMPRIMIENDO LA COLA FINAL
          while ((!queue2.isEmpty())){
              
-         
-              
              
         //RECORRIENDO LA COLA
              String cola2=queue2.element();
