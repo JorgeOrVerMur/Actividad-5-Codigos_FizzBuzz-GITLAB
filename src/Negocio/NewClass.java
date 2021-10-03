@@ -14,8 +14,12 @@ import java.io.IOException;
  */
 public class NewClass {
 	public static void main(String[] args) throws DocumentException, IOException {	
-		Codigos_FizzBuzz student = new Codigos_FizzBuzz(100,110,2);
-		student.getMatrizFizzBuzz();
+		
+            Codigos_FizzBuzz student = new Codigos_FizzBuzz(100,110,2);
+		
+            //student.consolaFizzBuzz();
+            
+            //student.imprimirPDF();
                 //char matriz1 [][]=student.getMatrizFizzBuzz();
                 
                 //student.crearPDF(matriz1);
