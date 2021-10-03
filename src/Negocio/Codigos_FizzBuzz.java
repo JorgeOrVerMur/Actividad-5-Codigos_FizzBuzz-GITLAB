@@ -96,6 +96,7 @@ public class Codigos_FizzBuzz {
                 queue.add(charToStringA);
                 i=i+1;
             }
+        
         //SEPARANDO DE A DOS          
         if(m==2){                                
         char myCharA2 = digits1[i];                         //System.out.println("i myCharA2 "+myCharA2);
@@ -113,6 +114,7 @@ public class Codigos_FizzBuzz {
                     i=i+1;
                 }                                                
             }
+        
         //SEPARANDO EN GRUPOS DE 3 O MAS
         if(m>=3){                       
                nuevaCadena=""; 
@@ -147,6 +149,9 @@ public class Codigos_FizzBuzz {
             }
 
         }//FIN DEL WHILE QUE SEPARA EN GRUPOS DE m
+        
+        
+        
             //System.out.println(" ");
         while ((!queue.isEmpty())){
             
@@ -174,6 +179,7 @@ public class Codigos_FizzBuzz {
                                    //System.out.println(x + " ");  
                                    //System.out.print(x+ " ");
                                    nuevaCadena2=nuevaCadena2+x;
+                                   
                                }
                 }
             queue.remove();
@@ -210,6 +216,7 @@ contadorCadena= (b-a)+1;
              //System.out.println("cola2 "+cola2);
         String cadenaFinal = cola2;//Auxiliar de las Cadenas de la cola
         char[] listaChar = cadenaFinal.toCharArray();//CREAR UN ARRAY DE CARACTERES CON LA CADENA
+        
              //System.out.println("EL ARRAY DE CHAR TIENE= "+listaChar);
              //System.out.println(listaChar);
                     //String cadena="hola";
@@ -265,16 +272,43 @@ contadorCadena= (b-a)+1;
          documento.add(titulo);
          titulo.setAlignment(Element.ALIGN_JUSTIFIED);
          
+         int vari=0;
           int auxB=0;
+          int ascii=0;
         // Creamos una tabla
-        PdfPTable tabla = new PdfPTable(b);
-        while(auxB<=maxColu){
-        tabla.addCell(""+auxB);
-        //tabla.addCell("PALABRAS");
-        //tabla.addCell("TELEFONO");
-        auxB= auxB+1;
-        }
+        PdfPTable tabla = new PdfPTable(maxColu);
+        vari=maxColu*contadorCadena;
         
+
+        
+        for (int i = 0; i < matriz.length; i++) { 
+            for (int j = 0; j < matriz[i].length; j++) {
+                //ascii=matriz[i][j];
+                //System.out.println("ASCII "+ascii);
+                
+                tabla.addCell(matriz[i][j]+"");
+                vari=j+1;
+                while(vari< maxColu && vari>=matriz[i].length){
+                    tabla.addCell(" ");
+                    vari++;
+                }
+                /*
+                if(ascii >= 48 && ascii <= 57){                
+                    vari=j;
+                    
+                    tabla.addCell(matriz[i][j]+"");
+                    while(vari < matriz[i].length){
+                        tabla.addCell(" ");
+                        vari++;
+                        
+                    }                
+                }else{
+                    tabla.addCell(matriz[i][j]+"");
+                }
+                */
+            }
+            //System.out.println();
+        }//FINAL FOR DE LA MATRIZ        
 
         // Añadimos la tabla al documento
         documento.add(tabla);
