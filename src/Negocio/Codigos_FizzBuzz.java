@@ -172,9 +172,10 @@ public class Codigos_FizzBuzz {
                 }
                 queue.remove();
             }
-            queue2.add(nuevaCadena2); //GUARDANDO CADENAS
+            queue2.add(nuevaCadena2); //GUARDANDO EN COLA
             nuevaCadena2="";
         }//FIN DEL FOR
+        
         contadorCadena= (b-a)+1;
         //CREANDO LA MATRIZ DE n FILAS SIN DEFINIR COLUMNAS
         char [][] matriz = new char[contadorCadena][];
@@ -309,7 +310,7 @@ public class Codigos_FizzBuzz {
                 }
             queue.remove();
         }               
-    queue2.add(nuevaCadena2); //GUARDANDO CADENAS
+    queue2.add(nuevaCadena2); //GUARDANDO 
     nuevaCadena2="";
         }//FIN DEL FOR
     contadorCadena= (b-a)+1;
